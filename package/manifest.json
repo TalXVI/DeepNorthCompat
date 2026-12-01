@@ -1,10 +1,9 @@
 {
   "name": "DeepNorthCompat",
-  "version_number": "1.6.15",
-  "website_url": "https://github.com/TalXVI/DeepNorthCompat",
-  "description": "Fixes various vanilla/mod bugs and cross-mod incompatibilities.",
+  "version_number": "1.6.16",
+  "website_url": "https://github.com/TalXVI/CrossModCompat",
+  "description": "Renamed to CrossModCompat. This version installs CrossModCompat for you, so just update and you're done.",
   "dependencies": [
-    "denikson-BepInExPack_Valheim-5.4.2351",
-    "shudnal-ConditionalConfigSync-1.0.11"
+    "Talent-CrossModCompat-1.0.0"
   ]
 }

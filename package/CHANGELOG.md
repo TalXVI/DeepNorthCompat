@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.16
+
+- DeepNorthCompat is now CrossModCompat. This version no longer includes the mod and installs CrossModCompat instead.
+
 ## 1.6.15
 
 - Supports Zen.ModLib 1.14.23.
